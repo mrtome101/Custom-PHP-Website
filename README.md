@@ -43,4 +43,4 @@ www/
 ├── uploads/            # Logos, banners, favicons & custom admin uploads
 └── index.php           # Main landing & news page 
 ```
-<img src="https://[tera-image-ka-url.png](https://cdn.discordapp.com/attachments/1347989528216080394/1576920069798105149/Screenshot_2026-11-30_15-37-53.png?ex=6b0eacc2&is=6b0d5b42&hm=77257f5b5c927f4428cb6c7ff18ec8824f832a015c8ff4ed5d2d2dcc2311b3ed&)" width="85%" />
+<img src="https://cdn.discordapp.com/attachments/1347989528216080394/1576920069798105149/Screenshot_2026-11-30_15-37-53.png?ex=6b0eacc2&is=6b0d5b42&hm=77257f5b5c927f4428cb6c7ff18ec8824f832a015c8ff4ed5d2d2dcc2311b3ed&" width="85%" />
