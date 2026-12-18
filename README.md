@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:7C3AED,100:1a0a2e&height=230&section=header&text=WEBCODE&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Minecraft%20Server%20Website%20%26%20Live%20Admin%20Customizer&descAlignY=60&descSize=18" alt="WEBCODE banner" width="100%"/>
+<img src="assets/banner.svg" alt="WEBCODE" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&duration=3000&pause=800&color=22D3EE&center=true&vCenter=true&width=700&lines=Sleek+%26+lightweight+PHP+template;Live+visual+customizer+with+instant+preview;Zero+database.+Just+upload+and+go.;Made+for+Pterodactyl+hosting" alt="Typing animation"/>
+<a href="https://github.com/YOUR-USERNAME/YOUR-REPO">
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&duration=2800&pause=700&color=B66DFF&center=true&vCenter=true&width=720&height=45&lines=%E2%9A%A1+Sleek+%26+lightweight+PHP+template;%F0%9F%8E%A8+Live+visual+customizer+with+instant+preview;%F0%9F%9A%80+Zero+database.+Upload+and+go.;%F0%9F%94%90+2FA+%2B+Bot+check+%2B+Secret+admin+URL;%F0%9F%93%B1+Mobile+%26+PC+live+preview" alt="Typing animation"/>
+</a>
 
-<br/><br/>
+<br/>
 
 ![PHP](https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-None%20(JSON)-10B981?style=for-the-badge&logo=json&logoColor=white)
@@ -12,22 +14,24 @@
 ![Responsive](https://img.shields.io/badge/Mobile%20%26%20PC-Preview-A3E635?style=for-the-badge)
 ![Security](https://img.shields.io/badge/Admin-2FA%20%2B%20Bot%20Check-F43F5E?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
-[**Live Demo**](https://your-site.com) &nbsp;•&nbsp; [**Report Bug**](https://github.com/YOUR-USERNAME/YOUR-REPO/issues) &nbsp;•&nbsp; [**Request Feature**](https://github.com/YOUR-USERNAME/YOUR-REPO/issues)
+<a href="https://your-site.com"><img src="https://img.shields.io/badge/%F0%9F%8C%90_LIVE_DEMO-911AEE?style=for-the-badge" alt="Live demo"/></a>
+<a href="https://github.com/YOUR-USERNAME/YOUR-REPO/issues"><img src="https://img.shields.io/badge/%F0%9F%90%9B_REPORT_BUG-1a0a2e?style=for-the-badge" alt="Report bug"/></a>
+<a href="https://github.com/YOUR-USERNAME/YOUR-REPO/stargazers"><img src="https://img.shields.io/badge/%E2%AD%90_STAR_THIS_REPO-22D3EE?style=for-the-badge&labelColor=0b0516" alt="Star"/></a>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📸 Preview
 
 <div align="center">
 
-<img src="https://cdn.discordapp.com/attachments/1347989528216080394/1576920069798105149/Screenshot_2026-11-30_15-37-53.png?ex=6b0eacc2&is=6b0d5b42&hm=77257f5b5c927f4428cb6c7ff18ec8824f832a015c8ff4ed5d2d2dcc2311b3ed&" width="90%" alt="Home page"/>
+<img src="https://cdn.discordapp.com/attachments/1347989528216080394/1576920069798105149/Screenshot_2026-11-30_15-37-53.png?ex=6b0eacc2&is=6b0d5b42&hm=77257f5b5c927f4428cb6c7ff18ec8824f832a015c8ff4ed5d2d2dcc2311b3ed&" width="92%" alt="Home page"/>
 
 </div>
 
 <details>
-<summary><b>🖼️ Click to see more screenshots</b></summary>
+<summary><b>🖼️ Click to open the full gallery (8 screenshots)</b></summary>
 <br/>
 
 <div align="center">
@@ -53,48 +57,78 @@
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## ✨ Features
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top" align="center">
 
-### 🎨 Live Visual Customizer
-Open `/admin/` and change colors, background tones, fonts and logo size with an **instant side-by-side preview** before you save.
-
-### 📱🖥️ Mobile & PC Switcher
-Toggle between a phone view and a 1280px desktop view right inside the admin panel.
-
-### 🚀 Zero Database
-Everything (texts, rules, staff, settings) lives in `data/settings.json`. **No MySQL needed.**
-
-### 🌐 Live Server & Discord Status
-Real-time player count and Discord online members, with automatic proxy fallbacks.
+### 🎨<br/>Live Customizer
+Change colors, fonts, backgrounds and logo size from `/admin/` with an **instant side-by-side preview**.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top" align="center">
 
-### 👥 Staff Roster & Profiles
-Manage ranks, custom 3D Minecraft skins, profile banners, Discord handles and bios from the panel.
+### 📱🖥️<br/>Mobile & PC View
+Switch between phone and 1280px desktop preview right inside the admin panel.
 
-### 📜 Rules & Vote Pages
-Unlimited rule sections with icons and color highlights (`[[text]]` and `**bold**`), plus editable vote links.
+</td>
+<td width="33%" valign="top" align="center">
 
-### ✨ Effects & Extras
-`tsParticles` background, announcement bar, button effects and **one-click maintenance mode**.
+### 🚀<br/>Zero Database
+Texts, rules, staff and settings live in `data/settings.json`. **No MySQL needed.**
 
-### 🔐 Secure Admin
-2-step login, bot check, brute-force lockout, secret admin URL and IP allow-list.
+</td>
+</tr>
+<tr>
+<td valign="top" align="center">
+
+### 👥<br/>Staff Roster
+Ranks, 3D Minecraft skins, banners, Discord handles and bios, all editable from the panel.
+
+</td>
+<td valign="top" align="center">
+
+### 📜<br/>Rules & Vote
+Unlimited rule sections with icons and highlights (`[[text]]`, `**bold**`) plus editable vote links.
+
+</td>
+<td valign="top" align="center">
+
+### 🌐<br/>Live Status
+Real-time player count and Discord online members with automatic proxy fallbacks.
+
+</td>
+</tr>
+<tr>
+<td valign="top" align="center">
+
+### ✨<br/>Effects
+`tsParticles` background, rising dots, button effects and an announcement bar.
+
+</td>
+<td valign="top" align="center">
+
+### 🚧<br/>Maintenance Mode
+Take the site offline for visitors with **one click**, and bring it back just as fast.
+
+</td>
+<td valign="top" align="center">
+
+### 🔐<br/>Secure Admin
+2-step login, bot check, lockouts, secret admin URL, IP allow-list and Discord alerts.
 
 </td>
 </tr>
 </table>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🚀 Quick Start (Pterodactyl)
+## 🚀 Quick Start
+
+> Made for the Pterodactyl **"Nginx + PHP"** egg.
 
 ```text
 1. Panel → Files → open your webroot ("webroot" or "www") and delete old files
@@ -105,7 +139,7 @@ Unlimited rule sections with icons and color highlights (`[[text]]` and `**bold*
    Admin  →  http://YOUR-IP:PORT/admin/
 ```
 
-> If saving fails, make `data/` and `uploads/` writable (`755` or `775`).
+If saving fails, make `data/` and `uploads/` writable (`755` or `775`).
 
 ### 🔑 Default login
 
@@ -113,7 +147,7 @@ Unlimited rule sections with icons and color highlights (`[[text]]` and `**bold*
 |:---:|:---:|
 | `admin` | `admin` |
 
-> ⚠️ **Change it first!** Admin panel → **Security → Login**.
+> ⚠️ **Change it first:** Admin panel → **Security → Login**.
 
 <details>
 <summary><b>🆘 Forgot your password?</b></summary>
@@ -124,7 +158,19 @@ Unlimited rule sections with icons and color highlights (`[[text]]` and `**bold*
 
 </details>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 🛡️ Security Levels
+
+| Level | Tries | Lock time | Auto sign-out |
+|:---|:---:|:---:|:---:|
+| 🟢 **Normal** | 8 | 5 min | 4 hours |
+| 🟡 **Strong** | 5 | 15 min | 2 hours |
+| 🔴 **Maximum** | 3 | 1 hour | 30 min |
+
+Bot check styles: **One tap**, **Slide**, **Pick the block** or **Off**. All self-hosted, no outside service.
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 ## 📂 Project Structure
 
@@ -142,14 +188,21 @@ www/
 └── index.php           # Main landing & news page
 ```
 
----
-
 ## 🔄 Updating
 
-Upload and **Unarchive** over the old files. Your `data/settings.json` and `uploads/custom` are not in the zip, so they stay safe.
-Back up `admin/password.php` first if you edited it.
+Upload and **Unarchive** over the old files. Your `data/settings.json` and `uploads/custom` are not in the zip, so they stay safe. Back up `admin/password.php` first if you edited it.
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 🧰 Built With
+
+![PHP](https://img.shields.io/badge/-PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![FontAwesome](https://img.shields.io/badge/-FontAwesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white)
+![tsParticles](https://img.shields.io/badge/-tsParticles-000000?style=flat-square)
+![Discord](https://img.shields.io/badge/-Discord%20Webhooks-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 ## 🤝 Contributing
 
@@ -158,14 +211,14 @@ Back up `admin/password.php` first if you edited it.
 3. `git commit -m "Add cool thing"`
 4. Push and open a Pull Request
 
----
-
 <div align="center">
+
+<br/>
 
 ### ⭐ If you like WEBCODE, give it a star! ⭐
 
 **Made with 💜 by [YOUR-NAME](https://github.com/YOUR-USERNAME)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a2e,50:7C3AED,100:00B4D8&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a2e,50:911AEE,100:22D3EE&height=130&section=footer" width="100%" alt="footer"/>
 
 </div>
