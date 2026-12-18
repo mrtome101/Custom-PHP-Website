@@ -216,7 +216,7 @@ Upload and **Unarchive** over the old files. Your `data/settings.json` and `uplo
 
 ### ⭐ If you like WEBCODE, give it a star! ⭐
 
-**Made with 💜 by [YOUR-NAME](https://github.com/YOUR-USERNAME)**
+**Made with 💜 by [MrTome](https://github.com/mrtome101)**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0a2e,50:911AEE,100:22D3EE&height=130&section=footer" width="100%" alt="footer"/>
 
