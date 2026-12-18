@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="WEBCODE" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:911AEE,50:7C3AED,100:22D3EE&height=250&section=header&text=WEBCODE&fontSize=85&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=Minecraft%20Server%20Website%20%26%20Live%20Admin%20Customizer&descAlignY=58&descSize=20" alt="WEBCODE" width="100%"/>
 
 <a href="https://github.com/YOUR-USERNAME/YOUR-REPO">
 <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&duration=2800&pause=700&color=B66DFF&center=true&vCenter=true&width=720&height=45&lines=%E2%9A%A1+Sleek+%26+lightweight+PHP+template;%F0%9F%8E%A8+Live+visual+customizer+with+instant+preview;%F0%9F%9A%80+Zero+database.+Upload+and+go.;%F0%9F%94%90+2FA+%2B+Bot+check+%2B+Secret+admin+URL;%F0%9F%93%B1+Mobile+%26+PC+live+preview" alt="Typing animation"/>
@@ -20,7 +20,7 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0516,25:911AEE,50:22D3EE,75:911AEE,100:0b0516&height=4" width="100%" alt=""/>
 
 ## 📸 Preview
 
@@ -57,7 +57,7 @@
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0516,25:911AEE,50:22D3EE,75:911AEE,100:0b0516&height=4" width="100%" alt=""/>
 
 ## ✨ Features
 
@@ -124,7 +124,7 @@ Take the site offline for visitors with **one click**, and bring it back just as
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0516,25:911AEE,50:22D3EE,75:911AEE,100:0b0516&height=4" width="100%" alt=""/>
 
 ## 🚀 Quick Start
 
@@ -158,7 +158,7 @@ If saving fails, make `data/` and `uploads/` writable (`755` or `775`).
 
 </details>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0516,25:911AEE,50:22D3EE,75:911AEE,100:0b0516&height=4" width="100%" alt=""/>
 
 ## 🛡️ Security Levels
 
@@ -170,7 +170,7 @@ If saving fails, make `data/` and `uploads/` writable (`755` or `775`).
 
 Bot check styles: **One tap**, **Slide**, **Pick the block** or **Off**. All self-hosted, no outside service.
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0516,25:911AEE,50:22D3EE,75:911AEE,100:0b0516&height=4" width="100%" alt=""/>
 
 ## 📂 Project Structure
 
@@ -192,7 +192,7 @@ www/
 
 Upload and **Unarchive** over the old files. Your `data/settings.json` and `uploads/custom` are not in the zip, so they stay safe. Back up `admin/password.php` first if you edited it.
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0b0516,25:911AEE,50:22D3EE,75:911AEE,100:0b0516&height=4" width="100%" alt=""/>
 
 ## 🧰 Built With
 
@@ -201,7 +201,6 @@ Upload and **Unarchive** over the old files. Your `data/settings.json` and `uplo
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 ![FontAwesome](https://img.shields.io/badge/-FontAwesome-528DD7?style=flat-square&logo=fontawesome&logoColor=white)
-![tsParticles](https://img.shields.io/badge/-tsParticles-000000?style=flat-square)
 ![Discord](https://img.shields.io/badge/-Discord%20Webhooks-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 ## 🤝 Contributing
